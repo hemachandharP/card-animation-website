@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>JWT Bank — Premium Metal Cards</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="scrollbar"></div>
+
+<nav>
+  <a class="brand" data-nav="home">JWT<span>BANK</span></a>
+  <div class="nav-links">
+    <a data-nav="home" class="active">Home</a>
+    <a data-nav="cards">Cards</a>
+    <a data-nav="pricing">Pricing</a>
+    <a data-nav="about">About</a>
+  </div>
+</nav>
+
+<!-- ================= HOME ================= -->
+<div class="page visible" id="page-home">
+
+  <!-- Pinned scroll-scrubbed hero -->
+  <div class="hero-track" id="heroTrack">
+    <div class="hero-sticky">
+      <div class="scene" id="scene">
+        <div class="stage" id="stage"></div>
+      </div>
+
+      <div class="hero-copy" id="heroCopy">
+        <div class="eyebrow">Metal. Motion. Money.</div>
+        <h1>A card that moves like you do.</h1>
+        <p>Precision-milled metal cards with live motion finishes, zero FX fees, and instant controls from your phone.</p>
+        <a class="hero-cta" data-nav="cards">Explore the cards</a>
+      </div>
+
+      <!-- Captions that swap as scroll drives the deck -->
+      <div class="scroll-caption" data-step="0">
+        <div class="cap-index">01 / 04</div>
+        <h3>Milled, not printed</h3>
+        <p>Each card is cut from a single sheet of aerospace-grade metal. You'll feel the difference on day one.</p>
+      </div>
+      <div class="scroll-caption" data-step="1">
+        <div class="cap-index">02 / 04</div>
+        <h3>Zero FX, everywhere</h3>
+        <p>Spend in 140+ currencies at the real mid-market rate. No markup, no weekend surcharge, no asterisks.</p>
+      </div>
+      <div class="scroll-caption" data-step="2">
+        <div class="cap-index">03 / 04</div>
+        <h3>Freeze in 0.9 seconds</h3>
+        <p>Lost your card at dinner? One tap and it's dead. Another tap and it's back. Faster than the dessert menu.</p>
+      </div>
+      <div class="scroll-caption" data-step="3">
+        <div class="cap-index">04 / 04</div>
+        <h3>Numbers that rotate</h3>
+        <p>Virtual card numbers rotate automatically for online checkout, so a leaked number is a useless number.</p>
+      </div>
+
+      <div class="scroll-hint" id="scrollHint">Scroll to flip the deck</div>
+    </div>
+  </div>
+
+  <!-- Marquee strip -->
+  <div class="marquee">
+    <div class="marquee-inner" id="marqueeInner">
+      <span>Zero FX Fees</span><span>◆</span><span>Milled Metal</span><span>◆</span><span>0.9s Freeze</span><span>◆</span><span>140+ Currencies</span><span>◆</span><span>Rotating Virtual Numbers</span><span>◆</span>
+      <span>Zero FX Fees</span><span>◆</span><span>Milled Metal</span><span>◆</span><span>0.9s Freeze</span><span>◆</span><span>140+ Currencies</span><span>◆</span><span>Rotating Virtual Numbers</span><span>◆</span>
+    </div>
+  </div>
+
+  <!-- Feature rows with scroll reveal -->
+  <div class="features">
+    <div class="feature-row">
+      <div class="f-text reveal">
+        <div class="eyebrow">Security</div>
+        <h2>Your card, on a leash you control.</h2>
+        <p>Set per-merchant limits, kill online payments while you sleep, or lock the card to one country while you travel. Every rule applies instantly — no calls, no forms.</p>
+      </div>
+      <div class="f-visual reveal d1">
+        <div class="big-mono">0.9s</div>
+        <div class="sub-mono">Average freeze time</div>
+      </div>
+    </div>
+
+    <div class="feature-row flip">
+      <div class="f-text reveal">
+        <div class="eyebrow">Foreign Exchange</div>
+        <h2>The mid-market rate. Full stop.</h2>
+        <p>Most cards quietly add 2–4% on foreign spend. JWT settles at the interbank rate in 140+ currencies, weekdays and weekends alike. What you see on XE is what you pay.</p>
+      </div>
+      <div class="f-visual reveal d1">
+        <div class="big-mono">0.00%</div>
+        <div class="sub-mono">FX markup, always</div>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="f-text reveal">
+        <div class="eyebrow">Cashback</div>
+        <h2>Paid back on everything. Automatically.</h2>
+        <p>Flat cashback on every purchase, credited daily — not points, not a portal, not a category wheel. Metal members earn 1.2%, Obsidian earns 2%.</p>
+      </div>
+      <div class="f-visual reveal d1">
+        <div class="big-mono">2.0%</div>
+        <div class="sub-mono">Obsidian cashback rate</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animated counters -->
+  <div class="counters">
+    <div class="counter reveal"><div class="num" data-count="2400000" data-suffix="">0</div><div class="lbl">Cardholders</div></div>
+    <div class="counter reveal d1"><div class="num" data-count="140" data-suffix="+">0</div><div class="lbl">Currencies</div></div>
+    <div class="counter reveal d2"><div class="num" data-count="12" data-suffix="B">0</div><div class="lbl">Processed / yr ($)</div></div>
+    <div class="counter reveal d3"><div class="num" data-count="60" data-suffix="s">0</div><div class="lbl">Support answer time</div></div>
+  </div>
+
+  <!-- Final CTA -->
+  <div class="final-cta">
+    <h2 class="reveal">Heavy in the hand.<br/>Weightless everywhere else.</h2>
+    <p class="reveal d1">Order today, tap tomorrow. Ships worldwide in 48 hours.</p>
+    <a class="hero-cta reveal d2" data-nav="pricing">See membership tiers</a>
+  </div>
+</div>
+
+<!-- ================= CARDS ================= -->
+<div class="page" id="page-cards">
+  <div class="page-inner">
+    <div class="eyebrow">The Collection</div>
+    <h1 class="page-title">Five finishes.<br/>One standard.</h1>
+    <p class="lede">Every JWT card is CNC-milled from a single sheet of aerospace-grade metal, then finished with a motion-reactive coating you can actually feel.</p>
+    <div class="card-grid" id="cardGrid"></div>
+  </div>
+</div>
+
+<!-- ================= PRICING ================= -->
+<div class="page" id="page-pricing">
+  <div class="page-inner">
+    <div class="eyebrow">Membership</div>
+    <h1 class="page-title">Simple tiers.<br/>No fine print.</h1>
+    <p class="lede">Every tier includes zero FX fees, instant freeze, virtual cards, and 24/7 human support. Cancel anytime.</p>
+    <div class="plans">
+      <div class="plan">
+        <div class="tier">Standard</div>
+        <div class="price">$0</div>
+        <div class="per">per month</div>
+        <ul>
+          <li>Recycled polymer card</li>
+          <li>Zero FX fees up to $1,000/mo</li>
+          <li>Instant notifications</li>
+          <li>1 virtual card</li>
+        </ul>
+        <div class="plan-btn">Get Standard</div>
+      </div>
+      <div class="plan featured">
+        <div class="tier">Metal</div>
+        <div class="price">$14</div>
+        <div class="per">per month</div>
+        <ul>
+          <li>Milled metal card, 5 finishes</li>
+          <li>Unlimited zero-fee FX</li>
+          <li>Airport lounge access ×4</li>
+          <li>10 virtual cards</li>
+          <li>1.2% cashback everywhere</li>
+        </ul>
+        <div class="plan-btn">Get Metal</div>
+      </div>
+      <div class="plan">
+        <div class="tier">Obsidian</div>
+        <div class="price">$40</div>
+        <div class="per">per month</div>
+        <ul>
+          <li>Matte-black tungsten card</li>
+          <li>Unlimited lounge access</li>
+          <li>Dedicated concierge line</li>
+          <li>2% cashback everywhere</li>
+        </ul>
+        <div class="plan-btn">Get Obsidian</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="page" id="page-about">
+  <div class="page-inner">
+    <div class="eyebrow">About JWT Bank</div>
+    <h1 class="page-title">Built for people who<br/>hate waiting.</h1>
+    <div class="stats">
+      <div class="stat"><div class="num">2.4M</div><div class="lbl">Cardholders</div></div>
+      <div class="stat"><div class="num">140+</div><div class="lbl">Currencies</div></div>
+      <div class="stat"><div class="num">0.9s</div><div class="lbl">Avg. freeze time</div></div>
+      <div class="stat"><div class="num">24/7</div><div class="lbl">Human support</div></div>
+    </div>
+    <div class="about-body">
+      <p>JWT Bank started with a simple irritation: cards felt like paperwork. Slow to arrive, slow to freeze, and priced like the fees were the product. We rebuilt the card from the metal up — one app, one tap to freeze, one clear price.</p>
+      <p>Today our cards move through 140+ currencies without markup, and every account is protected by hardware-level encryption and real humans who answer in under a minute.</p>
+      <p>We're a licensed and regulated institution, and every eligible deposit is insured. But mostly, we just want the card in your pocket to feel as fast as the rest of your life.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div>© 2026 JWT BANK — DEMO SITE</div>
+  <div>MADE WITH MOTION</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
